@@ -1,0 +1,6 @@
+{
+  "name": "Tic Tac Toe AI – Ultimate Challenge",
+  "description": "A modern dark-mode Tic Tac Toe game featuring Human vs Computer with Easy, Medium, and unbeatable Minimax Hard AI, plus local two-player mode and persistent score tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
